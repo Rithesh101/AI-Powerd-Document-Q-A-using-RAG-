@@ -1,0 +1,19 @@
+# Environments
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+share/
+
+# Node
+node_modules/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local env
+.env
